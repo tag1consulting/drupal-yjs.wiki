@@ -1,5 +1,3 @@
-# Roadmap for Drupal Yjs
-
 ## Basic
 * Create a basic prosemirror, quilljs or Gutenberg editor instance
 * Create the field formatters needed (See presentation) — might not be needed for Gutenberg as that has a module
