@@ -1,6 +1,6 @@
 ## Basic
 * Create a basic prosemirror, quilljs or Gutenberg editor instance
-* Create the field formatters needed (See presentation) — might not be needed for Gutenberg as that has a module
+* Create the field formatters needed
 * Create the security hash and expose via JS settings per editor instance
 * Connect everything to a Yjs instance
 * Ensure that publish button, publishes but creates the session around
