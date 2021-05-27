@@ -8,4 +8,4 @@
 ## Advanced
 * Expose the necessary user information so that awareness works
 * Create a JS editor that simultaneously attaches to several fields OR have one Yjs document that can be extended hierarchically [to support structured content] => No. 1 Drupal requirement
-* Re-Create a comments plugin so that inline commenting is possible. (Store as selection in a different Ydoc)
+* Re-create a Comments plugin so that inline commenting is possible. (Store as selection in a different Ydoc)
