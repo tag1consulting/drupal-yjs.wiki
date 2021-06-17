@@ -3,7 +3,7 @@
 * Create the field formatters needed
 * Create the security hash and expose via JS settings per editor instance
 * Connect everything to a Yjs instance
-* Ensure that publish button, publishes but creates the session around
+* Ensure that publish button publishes, creates the session
 
 ## Advanced
 * Expose the necessary user information so that awareness works
